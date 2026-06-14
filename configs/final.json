@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "split": {
+    "val_ratio": 0.15,
+    "test_ratio": 0.15
+  },
+  "model": {
+    "hidden_dim": 256,
+    "activation": "relu"
+  },
+  "training": {
+    "epochs": 40,
+    "batch_size": 256,
+    "initial_lr": 0.03,
+    "lr_decay": 0.85,
+    "lr_decay_epochs": 10,
+    "weight_decay": 0.0001,
+    "early_stopping_patience": 12
+  },
+  "search": {
+    "enabled": true,
+    "use_best_search_params": true
+  }
+}
+
